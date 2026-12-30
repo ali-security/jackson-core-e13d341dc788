@@ -35,7 +35,7 @@ class NumberOutputTest
     // but has been run to verify full range manually
     @Test
     // Comment out for manual testing:
-    @Disabled
+    @Disabled("Manual full-range check over all ints; excluded from CI by upstream")
     void divBy1000FullRange() {
         for (int number = 0; number <= Integer.MAX_VALUE; ++number) {
             int expected = number / 1000;
